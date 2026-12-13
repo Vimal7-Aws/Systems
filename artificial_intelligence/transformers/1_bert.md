@@ -40,3 +40,4 @@ ALBERT	Parameter-efficient language modelling
 Sentence-BERT (SBERT)	Sentence embeddings and similarity
 MiniLM	Lightweight embeddings and reranking
 DeBERTa	Advanced language understanding
+
